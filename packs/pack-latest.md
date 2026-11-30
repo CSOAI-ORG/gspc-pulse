@@ -1,14 +1,14 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-11-27T21:57:00Z UTC · series: 63 rows since 2026-11-03.
+**Snapshot:** 2026-11-30T11:31:47Z UTC · series: 64 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
-- Capsule index: 10629 capsules (as_of 2026-11-27T07:11:08Z)
+- Capsule index: 10629 capsules (as_of 2026-11-29T02:10:09Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
 - CISA KEV: 1808 entries (released 2026-11-27T18:03:12.5733Z)
@@ -39,7 +39,7 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
 ```json
 {
   "anchors": {
-    "as_of": "2026-11-27T07:11:14Z",
+    "as_of": "2026-11-29T02:10:21Z",
     "ots_state": "PENDING_CALENDAR_COMMITMENT",
     "rekor_state": null,
     "xrpl_state": "PREPARED_NOT_SUBMITTED"
@@ -93,7 +93,7 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
     "untested": 7
   },
   "capsules": {
-    "as_of": "2026-11-27T07:11:08Z",
+    "as_of": "2026-11-29T02:10:09Z",
     "total": 10629
   },
   "cards": {
@@ -139,12 +139,12 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-11-27T21:57Z",
+    "fetched": "2026-11-30T11:31Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-    "new_30d_downloads": 616383,
-    "top_new_30d": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
+    "new_30d_downloads": 659285,
+    "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "top_trending": "thinkingmachines/Inkling-2-Mini",
-    "trend_score": 1368
+    "trend_score": 1211
   },
   "interop": {
     "mcp_trust": {
@@ -158,9 +158,9 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-11-27T08:56:35Z",
-      "challenge_402": 13,
-      "dead_404_or_unreachable": 86,
+      "as_of": "2026-11-30T08:52:02Z",
+      "challenge_402": 74,
+      "dead_404_or_unreachable": 1,
       "total": 100
     }
   },
@@ -199,10 +199,9 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 29,
+    "cadence_last14": 27,
     "cadence_prior14": 15,
     "cadence_weekly": {
-      "2026-W38": 3,
       "2026-W39": 12,
       "2026-W40": 6,
       "2026-W41": 5,
@@ -229,20 +228,10 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
         "cve": "CVE-2026-116606",
         "due": "2026-11-13",
         "epss": 0.13801,
-        "epss_date": "2026-11-27",
+        "epss_date": "2026-11-29",
         "epss_percentile": 0.97184,
         "product": "Barracuda Email Security Gateway (ESG)",
         "vendor": "Barracuda Networks"
-      },
-      {
-        "added": "2026-11-06",
-        "cve": "CVE-2026-19868",
-        "due": "2026-11-20",
-        "epss": 0.0054,
-        "epss_date": "2026-11-27",
-        "epss_percentile": 0.38965,
-        "product": "SonicOS SSLVPN",
-        "vendor": "SonicWall"
       }
     ],
     "ransomware_flagged_recent": 1,
@@ -250,18 +239,18 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
       "CVE-2024-10441"
     ],
     "ransomware_sample": {
-      "claimed_today": 15,
+      "claimed_today": 1,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "Inception": 6,
-        "N0n": 21,
-        "PixelLeaks": 6,
-        "iah6477": 6,
-        "rhysida": 6
+        "Inception": 7,
+        "N0n": 13,
+        "incransom": 8,
+        "qilin": 9,
+        "rhysida": 12
       },
-      "window_first": "2026-11-24",
-      "window_last": "2026-11-27"
+      "window_first": "2026-11-25",
+      "window_last": "2026-11-30"
     },
     "ransomware_share_pct": 20.0,
     "shortest_due_windows": [
@@ -307,6 +296,6 @@ fetched LIVE at 2026-11-27T21:57:00Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-11-27T21:57:00Z"
+  "ts": "2026-11-30T11:31:47Z"
 }
 ```
