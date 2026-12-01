@@ -1,17 +1,17 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-11-30T11:31:47Z UTC · series: 64 rows since 2026-11-03.
+**Snapshot:** 2026-12-01T01:56:37Z UTC · series: 65 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
 - Capsule index: 10629 capsules (as_of 2026-11-29T02:10:09Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
-- CISA KEV: 1808 entries (released 2026-11-27T18:03:12.5733Z)
+- CISA KEV: 1810 entries (released 2026-11-30T19:44:39.2733Z)
 
 ## Estate liveness (first-hop status codes)
 - asisecurity-portal.com: `ERR`
@@ -139,22 +139,22 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-11-30T11:31Z",
+    "fetched": "2026-12-01T01:56Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
     "new_30d_downloads": 659285,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "top_trending": "thinkingmachines/Inkling-2-Mini",
-    "trend_score": 1211
+    "trend_score": 1086
   },
   "interop": {
     "mcp_trust": {
-      "as_of": "2026-11-23T15:16:55Z",
-      "auth_challenged_401_403": 252,
-      "dead_404_or_unreachable": 24,
-      "initialize_ok_open": 23,
-      "initialize_ok_tools_listed": 191,
+      "as_of": "2026-11-30T16:04:43Z",
+      "auth_challenged_401_403": 251,
+      "dead_404_or_unreachable": 22,
+      "initialize_ok_open": 22,
+      "initialize_ok_tools_listed": 194,
       "partial": true,
-      "registry_rows_seen": 2601,
+      "registry_rows_seen": 2552,
       "unique_hosts": 500
     },
     "x402_trust": {
@@ -165,9 +165,11 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
     }
   },
   "kev": {
-    "count": 1808,
-    "released": "2026-11-27T18:03:12.5733Z",
+    "count": 1810,
+    "released": "2026-11-30T19:44:39.2733Z",
     "top20": [
+      "CVE-2026-125160",
+      "CVE-2026-61500",
       "CVE-2026-120705",
       "CVE-2026-129243",
       "CVE-2026-136716",
@@ -185,9 +187,7 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
       "CVE-2026-131914",
       "CVE-2026-132165",
       "CVE-2026-133968",
-      "CVE-2026-134624",
-      "CVE-2026-129448",
-      "CVE-2026-123890"
+      "CVE-2026-134624"
     ]
   },
   "meta": {
@@ -199,10 +199,10 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 27,
+    "cadence_last14": 29,
     "cadence_prior14": 15,
     "cadence_weekly": {
-      "2026-W39": 12,
+      "2026-W39": 11,
       "2026-W40": 6,
       "2026-W41": 5,
       "2026-W42": 9,
@@ -211,14 +211,15 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
       "2026-W45": 3,
       "2026-W46": 12,
       "2026-W47": 9,
-      "2026-W48": 18
+      "2026-W48": 18,
+      "2026-W49": 2
     },
-    "catalog_total": 1808,
+    "catalog_total": 1810,
     "cwe_top_recent": {
       "CWE-502": 3,
       "CWE-611": 2,
-      "CWE-78": 4,
-      "CWE-863": 2,
+      "CWE-636": 2,
+      "CWE-78": 3,
       "CWE-91": 2,
       "CWE-918": 2
     },
@@ -228,7 +229,7 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
         "cve": "CVE-2026-116606",
         "due": "2026-11-13",
         "epss": 0.13801,
-        "epss_date": "2026-11-29",
+        "epss_date": "2026-11-30",
         "epss_percentile": 0.97184,
         "product": "Barracuda Email Security Gateway (ESG)",
         "vendor": "Barracuda Networks"
@@ -239,17 +240,17 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
       "CVE-2024-10441"
     ],
     "ransomware_sample": {
-      "claimed_today": 1,
+      "claimed_today": 0,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
         "Inception": 7,
-        "N0n": 13,
-        "incransom": 8,
-        "qilin": 9,
+        "iah6477": 6,
+        "incransom": 9,
+        "qilin": 14,
         "rhysida": 12
       },
-      "window_first": "2026-11-25",
+      "window_first": "2026-11-26",
       "window_last": "2026-11-30"
     },
     "ransomware_share_pct": 20.0,
@@ -296,6 +297,6 @@ fetched LIVE at 2026-11-30T11:31:47Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-11-30T11:31:47Z"
+  "ts": "2026-12-01T01:56:37Z"
 }
 ```
