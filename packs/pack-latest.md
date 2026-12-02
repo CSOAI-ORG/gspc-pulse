@@ -1,14 +1,14 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-01T01:56:37Z UTC · series: 65 rows since 2026-11-03.
+**Snapshot:** 2026-12-02T16:05:43Z UTC · series: 66 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
-- Capsule index: 10629 capsules (as_of 2026-11-29T02:10:09Z)
+- Capsule index: 10629 capsules (as_of 2026-11-30T21:12:21Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
 - CISA KEV: 1810 entries (released 2026-11-30T19:44:39.2733Z)
@@ -20,7 +20,7 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
 - diyhelp.ai: `200`
 - fishkeeper.ai: `200`
 - grabhire.ai: `200`
-- haulage.app: `ERR`
+- haulage.app: `200`
 - industrial-domains.com: `ERR`
 - industrial-hire-ai.com: `ERR`
 - koikeeper.ai: `200`
@@ -39,7 +39,7 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
 ```json
 {
   "anchors": {
-    "as_of": "2026-11-29T02:10:21Z",
+    "as_of": "2026-11-30T21:12:26Z",
     "ots_state": "PENDING_CALENDAR_COMMITMENT",
     "rekor_state": null,
     "xrpl_state": "PREPARED_NOT_SUBMITTED"
@@ -93,7 +93,7 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
     "untested": 7
   },
   "capsules": {
-    "as_of": "2026-11-29T02:10:09Z",
+    "as_of": "2026-11-30T21:12:21Z",
     "total": 10629
   },
   "cards": {
@@ -122,7 +122,7 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
       "diyhelp.ai": "200",
       "fishkeeper.ai": "200",
       "grabhire.ai": "200",
-      "haulage.app": "ERR",
+      "haulage.app": "200",
       "industrial-domains.com": "ERR",
       "industrial-hire-ai.com": "ERR",
       "koikeeper.ai": "200",
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-01T01:56Z",
+    "fetched": "2026-12-02T16:05Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-    "new_30d_downloads": 659285,
+    "new_30d_downloads": 881090,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "top_trending": "thinkingmachines/Inkling-2-Mini",
-    "trend_score": 1086
+    "top_trending": "Amazon-FMR/Ergo",
+    "trend_score": 1212
   },
   "interop": {
     "mcp_trust": {
@@ -158,9 +158,9 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-11-30T08:52:02Z",
-      "challenge_402": 74,
-      "dead_404_or_unreachable": 1,
+      "as_of": "2026-12-02T03:20:47Z",
+      "challenge_402": 83,
+      "dead_404_or_unreachable": 15,
       "total": 100
     }
   },
@@ -199,10 +199,10 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 29,
+    "cadence_last14": 28,
     "cadence_prior14": 15,
     "cadence_weekly": {
-      "2026-W39": 11,
+      "2026-W39": 7,
       "2026-W40": 6,
       "2026-W41": 5,
       "2026-W42": 9,
@@ -217,41 +217,30 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
     "catalog_total": 1810,
     "cwe_top_recent": {
       "CWE-502": 3,
-      "CWE-611": 2,
       "CWE-636": 2,
-      "CWE-78": 3,
+      "CWE-78": 2,
       "CWE-91": 2,
-      "CWE-918": 2
+      "CWE-918": 2,
+      "CWE-94": 2
     },
-    "perimeter_recent": [
-      {
-        "added": "2026-11-10",
-        "cve": "CVE-2026-116606",
-        "due": "2026-11-13",
-        "epss": 0.13801,
-        "epss_date": "2026-11-30",
-        "epss_percentile": 0.97184,
-        "product": "Barracuda Email Security Gateway (ESG)",
-        "vendor": "Barracuda Networks"
-      }
-    ],
+    "perimeter_recent": [],
     "ransomware_flagged_recent": 1,
     "ransomware_flagged_recent_cves": [
       "CVE-2024-10441"
     ],
     "ransomware_sample": {
-      "claimed_today": 0,
+      "claimed_today": 44,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "Inception": 7,
-        "iah6477": 6,
-        "incransom": 9,
-        "qilin": 14,
-        "rhysida": 12
+        "Booba Project": 5,
+        "N0n": 32,
+        "Vortex": 15,
+        "incransom": 6,
+        "qilin": 6
       },
-      "window_first": "2026-11-26",
-      "window_last": "2026-11-30"
+      "window_first": "2026-11-30",
+      "window_last": "2026-12-02"
     },
     "ransomware_share_pct": 20.0,
     "shortest_due_windows": [
@@ -297,6 +286,6 @@ fetched LIVE at 2026-12-01T01:56:37Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-01T01:56:37Z"
+  "ts": "2026-12-02T16:05:43Z"
 }
 ```

@@ -2,18 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **65** (runners: canonical×3, github-actions×31, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **66** (runners: canonical×3, github-actions×32, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-01T01:56:37Z**
-- Alert cards (frozen deltas): **39**
-- Verification log entries: **53**
-- Domains OK (2xx first-hop): **13 / 20**
+- Latest: **2026-12-02T16:05:43Z**
+- Alert cards (frozen deltas): **40**
+- Verification log entries: **54**
+- Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-11-22T00:07:19Z` — cards_store: 336 → **335**
-- `2026-11-22T00:07:19Z` — hf_top_id: "sentence-transformers/all-MiniLM-L6-v2" → **null**
-- `2026-11-22T00:07:19Z` — hf_top_new_30d: null → **"ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GG**
 - `2026-11-22T06:07:32Z` — cards_store: 336 → **335**
 - `2026-11-22T06:07:32Z` — hf_top_id: "sentence-transformers/all-MiniLM-L6-v2" → **null**
 - `2026-11-22T06:07:32Z` — hf_top_new_30d: null → **"ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GG**
@@ -48,12 +45,14 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-01T01:56:37Z` — kev_count: 1808 → **1810**
 - `2026-12-01T01:56:37Z` — kev_new_ids: "CVE-2026-125160" → **"CVE-2026-61500"**
 - `2026-12-01T01:56:37Z` — kev_released: "2026-11-27T18:03:12.5733Z" → **"2026-11-30T19:44:39.2733Z"**
+- `2026-12-02T16:05:43Z` — capsules_as_of: "2026-11-29T02:10:09Z" → **"2026-11-30T21:12:21Z"**
+- `2026-12-02T16:05:43Z` — hf_top_trending: "thinkingmachines/Inkling-2-Mini" → **"Amazon-FMR/Ergo"**
 
 ## Verification cadence (latest 6)
 
-- `2026-11-26T00:19:03Z` — verify_root_full public-root.json: **VALID**
 - `2026-11-27T02:50:25Z` — verify_root_full public-root.json: **VALID**
 - `2026-11-28T03:54:25Z` — verify_root_full public-root.json: **VALID**
 - `2026-11-29T02:02:32Z` — verify_root_full public-root.json: **VALID**
 - `2026-11-30T01:56:19Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-01T01:56:42Z` — verify_root_full public-root.json: **VALID**
+- `2026-12-02T16:05:47Z` — verify_root_full public-root.json: **VALID**
