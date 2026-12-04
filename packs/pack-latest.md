@@ -1,17 +1,17 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-02T16:05:43Z UTC · series: 66 rows since 2026-11-03.
+**Snapshot:** 2026-12-04T19:01:56Z UTC · series: 67 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
 - Capsule index: 10629 capsules (as_of 2026-11-30T21:12:21Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
-- CISA KEV: 1810 entries (released 2026-11-30T19:44:39.2733Z)
+- CISA KEV: 1814 entries (released 2026-12-04T18:49:17.5459Z)
 
 ## Estate liveness (first-hop status codes)
 - asisecurity-portal.com: `ERR`
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-02T16:05Z",
+    "fetched": "2026-12-04T19:01Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-    "new_30d_downloads": 881090,
+    "new_30d_downloads": 962541,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "top_trending": "Amazon-FMR/Ergo",
-    "trend_score": 1212
+    "top_trending": "Qwen/Qwen4-35B-A3B",
+    "trend_score": 3553
   },
   "interop": {
     "mcp_trust": {
@@ -158,16 +158,20 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-12-02T03:20:47Z",
-      "challenge_402": 83,
-      "dead_404_or_unreachable": 15,
+      "as_of": "2026-12-04T08:06:34Z",
+      "challenge_402": 74,
+      "dead_404_or_unreachable": 0,
       "total": 100
     }
   },
   "kev": {
-    "count": 1810,
-    "released": "2026-11-30T19:44:39.2733Z",
+    "count": 1814,
+    "released": "2026-12-04T18:49:17.5459Z",
     "top20": [
+      "CVE-2026-139934",
+      "CVE-2026-80325",
+      "CVE-2026-80326",
+      "CVE-2026-87887",
       "CVE-2026-125160",
       "CVE-2026-61500",
       "CVE-2026-120705",
@@ -183,11 +187,7 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
       "CVE-2026-133311",
       "CVE-2026-133303",
       "CVE-2026-133323",
-      "CVE-2026-132224",
-      "CVE-2026-131914",
-      "CVE-2026-132165",
-      "CVE-2026-133968",
-      "CVE-2026-134624"
+      "CVE-2026-132224"
     ]
   },
   "meta": {
@@ -200,9 +200,9 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
   },
   "swan": {
     "cadence_last14": 28,
-    "cadence_prior14": 15,
+    "cadence_prior14": 18,
     "cadence_weekly": {
-      "2026-W39": 7,
+      "2026-W39": 5,
       "2026-W40": 6,
       "2026-W41": 5,
       "2026-W42": 9,
@@ -212,16 +212,16 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
       "2026-W46": 12,
       "2026-W47": 9,
       "2026-W48": 18,
-      "2026-W49": 2
+      "2026-W49": 6
     },
-    "catalog_total": 1810,
+    "catalog_total": 1814,
     "cwe_top_recent": {
       "CWE-502": 3,
-      "CWE-636": 2,
+      "CWE-732": 2,
       "CWE-78": 2,
+      "CWE-863": 3,
       "CWE-91": 2,
-      "CWE-918": 2,
-      "CWE-94": 2
+      "CWE-918": 2
     },
     "perimeter_recent": [],
     "ransomware_flagged_recent": 1,
@@ -229,18 +229,18 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
       "CVE-2024-10441"
     ],
     "ransomware_sample": {
-      "claimed_today": 44,
+      "claimed_today": 45,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "Booba Project": 5,
-        "N0n": 32,
-        "Vortex": 15,
-        "incransom": 6,
-        "qilin": 6
+        "Booba Project": 8,
+        "Inception": 9,
+        "everest": 6,
+        "m3rx": 32,
+        "qilin": 9
       },
-      "window_first": "2026-11-30",
-      "window_last": "2026-12-02"
+      "window_first": "2026-12-02",
+      "window_last": "2026-12-04"
     },
     "ransomware_share_pct": 20.0,
     "shortest_due_windows": [
@@ -286,6 +286,6 @@ fetched LIVE at 2026-12-02T16:05:43Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-02T16:05:43Z"
+  "ts": "2026-12-04T19:01:56Z"
 }
 ```
