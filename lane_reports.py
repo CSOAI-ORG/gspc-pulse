@@ -157,7 +157,7 @@ def build_report():
         lines += ["", "## Frozen-delta timeline (latest 12)", ""]
         for a in alerts[-12:]:
             for k, v in a.get("changes", {}).items():
-                if isinstance(v, list) and len(v) == 2:
+                if isinstance(v, list) and len(v) == 2 and not k.endswith("_ids"):
                     lines.append("- `%s` — %s: %s → **%s**" % (
                         a["ts"], k, json.dumps(v[0])[:48], json.dumps(v[1])[:48]))
                 else:
@@ -381,7 +381,7 @@ const d=JSON.parse(document.getElementById('data').textContent);
 const fa=document.querySelector('#alerts tbody');
 for(const a of d.alerts){
   const ch=Object.entries(a.changes||{}).map(([k,v])=>
-    (Array.isArray(v)&&v.length===2)
+    (Array.isArray(v)&&v.length===2&&!k.endsWith("_ids"))
       ? k+': '+JSON.stringify(v[0])+' → <b>'+JSON.stringify(v[1])+'</b>'
       : k+': <b>'+JSON.stringify(v)+'</b>').join('<br>');
   const tr=document.createElement('tr');
@@ -428,7 +428,9 @@ Measurement, not endorsement; never a certification.
 ```
 """ % (tag, monday, len(week_rows), len(rows), len(week_alerts),
        ("\n".join("- `%s` — %s" % (a["ts"], ", ".join(
-           "%s → %s" % (k, json.dumps(v[1])[:40])
+           ("%s → %s" % (k, json.dumps(v[1])[:40])
+            if isinstance(v, list) and len(v) == 2 and not k.endswith("_ids")
+            else "%s: %s" % (k, json.dumps(v)[:40]))
            for k, v in a.get("changes", {}).items()))
            for a in week_alerts) or "— none —"),
        (week_rows[-1].get("ts") if week_rows else "—"),

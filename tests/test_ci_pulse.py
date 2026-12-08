@@ -1,3 +1,4 @@
+import os
 import unittest
 import ci_pulse
 
@@ -25,3 +26,25 @@ class CurrentPulseWriterTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WeeklyPackFormattingTests(unittest.TestCase):
+    def test_weekly_pack_handles_single_element_change_lists(self):
+        import tempfile
+        from unittest import mock
+        import lane_reports
+        with tempfile.TemporaryDirectory() as td:
+            os.makedirs(os.path.join(td, "packs"), exist_ok=True)
+            alerts_path = os.path.join(td, "alerts.jsonl")
+            pulse_path = os.path.join(td, "pulse.jsonl")
+            with open(pulse_path, "w") as pf:
+                pf.write('{"ts": "2999-01-04T01:00:00Z"}\n')
+            with open(alerts_path, "w") as af:
+                af.write('{"ts": "2999-01-04T01:00:00Z", "changes": {"kev_count": [1814, 1815], "kev_new_ids": ["CVE-2026-99999"]}}\n')
+            with mock.patch.object(lane_reports, "HERE", td), \
+                 mock.patch.object(lane_reports, "ALERTS", alerts_path), \
+                 mock.patch.object(lane_reports, "PULSE", pulse_path):
+                out_path = lane_reports.build_weekly_pack()
+                rendered = open(out_path).read()
+                self.assertIn("CVE-2026-99999", rendered)
+                self.assertIn("kev_count → 1815", rendered)
