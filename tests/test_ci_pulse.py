@@ -43,7 +43,7 @@ class WeeklyPackFormattingTests(unittest.TestCase):
                 af.write('{"ts": "2999-01-04T01:00:00Z", "changes": {"kev_count": [1814, 1815], "kev_new_ids": ["CVE-2026-99999"]}}\n')
             with mock.patch.object(lane_reports, "HERE", td), \
                  mock.patch.object(lane_reports, "ALERTS", alerts_path), \
-                 mock.patch.object(lane_reports, "PULSE", pulse_path):
+                 mock.patch.object(lane_reports, "load_rows", return_value=[{"ts": "2999-01-04T01:00:00Z"}]):
                 out_path = lane_reports.build_weekly_pack()
                 rendered = open(out_path).read()
                 self.assertIn("CVE-2026-99999", rendered)
