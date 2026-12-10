@@ -2,18 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **67** (runners: canonical×3, github-actions×33, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **68** (runners: canonical×3, github-actions×34, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-04T19:01:56Z**
-- Alert cards (frozen deltas): **41**
-- Verification log entries: **59**
+- Latest: **2026-12-10T02:57:22Z**
+- Alert cards (frozen deltas): **42**
+- Verification log entries: **60**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-11-22T12:07:18Z` — cards_store: 336 → **335**
-- `2026-11-22T12:07:18Z` — hf_top_id: "sentence-transformers/all-MiniLM-L6-v2" → **null**
-- `2026-11-22T12:07:18Z` — hf_top_new_30d: null → **"ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GG**
 - `2026-11-22T18:07:20Z` — cards_store: 336 → **335**
 - `2026-11-22T18:07:20Z` — hf_top_id: "sentence-transformers/all-MiniLM-L6-v2" → **null**
 - `2026-11-22T18:07:20Z` — hf_top_new_30d: null → **"ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GG**
@@ -48,12 +45,16 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-04T19:01:56Z` — kev_count: 1810 → **1814**
 - `2026-12-04T19:01:56Z` — kev_new_ids: **["CVE-2026-139934", "CVE-2026-80325", "CVE-2026-80326", "CVE-2026-87887"]**
 - `2026-12-04T19:01:56Z` — kev_released: "2026-11-30T19:44:39.2733Z" → **"2026-12-04T18:49:17.5459Z"**
+- `2026-12-10T02:57:22Z` — capsules_as_of: "2026-11-30T21:12:21Z" → **"2026-12-09T23:20:59Z"**
+- `2026-12-10T02:57:22Z` — kev_count: 1814 → **1821**
+- `2026-12-10T02:57:22Z` — kev_new_ids: **["CVE-2026-23871", "CVE-2026-52910", "CVE-2026-142748", "CVE-2026-145717", "CVE-**
+- `2026-12-10T02:57:22Z` — kev_released: "2026-12-04T18:49:17.5459Z" → **"2026-12-09T20:16:27.4496Z"**
 
 ## Verification cadence (latest 6)
 
-- `2026-12-02T16:05:47Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-03T18:08:23Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-04T19:02:01Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-05T01:46:38Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-06T01:40:29Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-07T01:52:26Z` — verify_root_full public-root.json: **VALID**
+- `2026-12-10T02:57:27Z` — verify_root_full public-root.json: **VALID**

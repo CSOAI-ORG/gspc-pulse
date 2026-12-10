@@ -1,17 +1,17 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-04T19:01:56Z UTC · series: 67 rows since 2026-11-03.
+**Snapshot:** 2026-12-10T02:57:22Z UTC · series: 68 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-10T02:57:22Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
-- Capsule index: 10629 capsules (as_of 2026-11-30T21:12:21Z)
+- Capsule index: 10629 capsules (as_of 2026-12-09T23:20:59Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
-- CISA KEV: 1814 entries (released 2026-12-04T18:49:17.5459Z)
+- CISA KEV: 1821 entries (released 2026-12-09T20:16:27.4496Z)
 
 ## Estate liveness (first-hop status codes)
 - asisecurity-portal.com: `ERR`
@@ -39,7 +39,7 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
 ```json
 {
   "anchors": {
-    "as_of": "2026-11-30T21:12:26Z",
+    "as_of": "2026-12-09T23:21:05Z",
     "ots_state": "PENDING_CALENDAR_COMMITMENT",
     "rekor_state": null,
     "xrpl_state": "PREPARED_NOT_SUBMITTED"
@@ -93,7 +93,7 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
     "untested": 7
   },
   "capsules": {
-    "as_of": "2026-11-30T21:12:21Z",
+    "as_of": "2026-12-09T23:20:59Z",
     "total": 10629
   },
   "cards": {
@@ -139,35 +139,42 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-04T19:01Z",
+    "fetched": "2026-12-10T02:57Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-    "new_30d_downloads": 962541,
+    "new_30d_downloads": 1273367,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "top_trending": "Qwen/Qwen4-35B-A3B",
-    "trend_score": 3553
+    "trend_score": 6245
   },
   "interop": {
     "mcp_trust": {
-      "as_of": "2026-11-30T16:04:43Z",
-      "auth_challenged_401_403": 251,
-      "dead_404_or_unreachable": 22,
-      "initialize_ok_open": 22,
-      "initialize_ok_tools_listed": 194,
+      "as_of": "2026-12-07T16:07:56Z",
+      "auth_challenged_401_403": 261,
+      "dead_404_or_unreachable": 21,
+      "initialize_ok_open": 18,
+      "initialize_ok_tools_listed": 189,
       "partial": true,
-      "registry_rows_seen": 2552,
+      "registry_rows_seen": 2538,
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-12-04T08:06:34Z",
-      "challenge_402": 74,
-      "dead_404_or_unreachable": 0,
+      "as_of": "2026-12-09T11:51:33Z",
+      "challenge_402": 78,
+      "dead_404_or_unreachable": 17,
       "total": 100
     }
   },
   "kev": {
-    "count": 1814,
-    "released": "2026-12-04T18:49:17.5459Z",
+    "count": 1821,
+    "released": "2026-12-09T20:16:27.4496Z",
     "top20": [
+      "CVE-2026-23871",
+      "CVE-2026-52910",
+      "CVE-2026-142748",
+      "CVE-2026-145717",
+      "CVE-2026-144435",
+      "CVE-2026-131530",
+      "CVE-2026-145693",
       "CVE-2026-139934",
       "CVE-2026-80325",
       "CVE-2026-80326",
@@ -180,14 +187,7 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
       "CVE-2026-103406",
       "CVE-2026-133469",
       "CVE-2025-41450",
-      "CVE-2023-25914",
-      "CVE-2023-25915",
-      "CVE-2026-133324",
-      "CVE-2026-133275",
-      "CVE-2026-133311",
-      "CVE-2026-133303",
-      "CVE-2026-133323",
-      "CVE-2026-132224"
+      "CVE-2023-25914"
     ]
   },
   "meta": {
@@ -199,11 +199,10 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 28,
-    "cadence_prior14": 18,
+    "cadence_last14": 16,
+    "cadence_prior14": 26,
     "cadence_weekly": {
-      "2026-W39": 5,
-      "2026-W40": 6,
+      "2026-W40": 4,
       "2026-W41": 5,
       "2026-W42": 9,
       "2026-W43": 8,
@@ -212,37 +211,61 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
       "2026-W46": 12,
       "2026-W47": 9,
       "2026-W48": 18,
-      "2026-W49": 6
+      "2026-W49": 6,
+      "2026-W50": 7
     },
-    "catalog_total": 1814,
+    "catalog_total": 1821,
     "cwe_top_recent": {
-      "CWE-502": 3,
-      "CWE-732": 2,
+      "CWE-20": 2,
       "CWE-78": 2,
       "CWE-863": 3,
       "CWE-91": 2,
-      "CWE-918": 2
+      "CWE-918": 3,
+      "CWE-95": 2
     },
-    "perimeter_recent": [],
-    "ransomware_flagged_recent": 1,
-    "ransomware_flagged_recent_cves": [
-      "CVE-2024-10441"
+    "perimeter_recent": [
+      {
+        "added": "2026-12-09",
+        "cve": "CVE-2026-145717",
+        "due": "2026-12-12",
+        "product": "BIG-IP APM",
+        "unscored": true,
+        "vendor": "F5"
+      },
+      {
+        "added": "2026-12-09",
+        "cve": "CVE-2026-144435",
+        "due": "2026-12-23",
+        "product": "AI Guardrails and Red Team",
+        "unscored": true,
+        "vendor": "F5"
+      },
+      {
+        "added": "2026-12-09",
+        "cve": "CVE-2026-131530",
+        "due": "2026-12-12",
+        "product": "Secure Email Gateway",
+        "unscored": true,
+        "vendor": "Cisco"
+      }
     ],
+    "ransomware_flagged_recent": 0,
+    "ransomware_flagged_recent_cves": [],
     "ransomware_sample": {
-      "claimed_today": 45,
+      "claimed_today": 0,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "Booba Project": 8,
-        "Inception": 9,
-        "everest": 6,
-        "m3rx": 32,
-        "qilin": 9
+        "Booba Project": 12,
+        "BrainCipher": 21,
+        "N0n": 12,
+        "qilin": 7,
+        "safepay": 9
       },
-      "window_first": "2026-12-02",
-      "window_last": "2026-12-04"
+      "window_first": "2026-12-07",
+      "window_last": "2026-12-09"
     },
-    "ransomware_share_pct": 20.0,
+    "ransomware_share_pct": 19.9,
     "shortest_due_windows": [
       {
         "added": "2025-09-25",
@@ -286,6 +309,6 @@ fetched LIVE at 2026-12-04T19:01:56Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-04T19:01:56Z"
+  "ts": "2026-12-10T02:57:22Z"
 }
 ```
