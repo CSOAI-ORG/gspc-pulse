@@ -5,7 +5,7 @@
   "feed": "feed.json",
   "latest": {
     "anchors": {
-      "as_of": "2026-12-09T23:21:05Z",
+      "as_of": "2026-12-14T02:28:56Z",
       "ots_state": "PENDING_CALENDAR_COMMITMENT",
       "rekor_state": null,
       "xrpl_state": "PREPARED_NOT_SUBMITTED"
@@ -59,8 +59,8 @@
       "untested": 7
     },
     "capsules": {
-      "as_of": "2026-12-09T23:20:59Z",
-      "total": 10629
+      "as_of": "2026-12-14T02:28:51Z",
+      "total": 10635
     },
     "cards": {
       "declared": 335,
@@ -105,12 +105,12 @@
       }
     },
     "hf": {
-      "fetched": "2026-12-12T03:21Z",
+      "fetched": "2026-12-14T15:36Z",
       "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-      "new_30d_downloads": 1407077,
+      "new_30d_downloads": 1640415,
       "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "top_trending": "Qwen/Qwen4-35B-A3B",
-      "trend_score": 2869
+      "trend_score": 2010
     },
     "interop": {
       "mcp_trust": {
@@ -124,9 +124,9 @@
         "unique_hosts": 500
       },
       "x402_trust": {
-        "as_of": "2026-12-09T11:51:33Z",
-        "challenge_402": 78,
-        "dead_404_or_unreachable": 17,
+        "as_of": "2026-12-14T14:43:27Z",
+        "challenge_402": 90,
+        "dead_404_or_unreachable": 2,
         "total": 100
       }
     },
@@ -168,7 +168,6 @@
       "cadence_last14": 18,
       "cadence_prior14": 27,
       "cadence_weekly": {
-        "2026-W40": 1,
         "2026-W41": 5,
         "2026-W42": 9,
         "2026-W43": 8,
@@ -195,8 +194,8 @@
           "cve": "CVE-2026-147577",
           "due": "2026-12-13",
           "epss": 0.04002,
-          "epss_date": "2026-12-11",
-          "epss_percentile": 0.91046,
+          "epss_date": "2026-12-14",
+          "epss_percentile": 0.91068,
           "product": "FortiAnalyzer and FortiManager",
           "vendor": "Fortinet"
         },
@@ -205,8 +204,8 @@
           "cve": "CVE-2026-0342",
           "due": "2026-12-24",
           "epss": 0.01611,
-          "epss_date": "2026-12-11",
-          "epss_percentile": 0.77164,
+          "epss_date": "2026-12-14",
+          "epss_percentile": 0.772,
           "product": "PAN-OS",
           "vendor": "Palo Alto Networks"
         },
@@ -215,8 +214,8 @@
           "cve": "CVE-2026-145717",
           "due": "2026-12-12",
           "epss": 0.1246,
-          "epss_date": "2026-12-11",
-          "epss_percentile": 0.96446,
+          "epss_date": "2026-12-14",
+          "epss_percentile": 0.96452,
           "product": "BIG-IP APM",
           "vendor": "F5"
         },
@@ -225,8 +224,8 @@
           "cve": "CVE-2026-144435",
           "due": "2026-12-23",
           "epss": 0.0249,
-          "epss_date": "2026-12-11",
-          "epss_percentile": 0.85427,
+          "epss_date": "2026-12-14",
+          "epss_percentile": 0.85454,
           "product": "AI Guardrails and Red Team",
           "vendor": "F5"
         },
@@ -235,8 +234,8 @@
           "cve": "CVE-2026-131530",
           "due": "2026-12-12",
           "epss": 0.09974,
-          "epss_date": "2026-12-11",
-          "epss_percentile": 0.95845,
+          "epss_date": "2026-12-14",
+          "epss_percentile": 0.95853,
           "product": "Secure Email Gateway",
           "vendor": "Cisco"
         }
@@ -246,18 +245,18 @@
         "CVE-2026-142748"
       ],
       "ransomware_sample": {
-        "claimed_today": 0,
+        "claimed_today": 5,
         "sample_size": 100,
         "source_kind": "recent-100 leak-site sample, not a census",
         "top_groups_sample": {
-          "2027 Dataleaks": 8,
-          "N0n": 24,
+          "Gorgona": 9,
+          "Orova": 9,
+          "Shard": 11,
           "iah6477": 6,
-          "thegentlemen": 23,
-          "ven0m": 10
+          "qilin": 7
         },
-        "window_first": "2026-12-10",
-        "window_last": "2026-12-11"
+        "window_first": "2026-12-11",
+        "window_last": "2026-12-14"
       },
       "ransomware_share_pct": 19.9,
       "shortest_due_windows": [
@@ -303,6 +302,6 @@
         }
       ]
     },
-    "ts": "2026-12-12T03:21:12Z"
+    "ts": "2026-12-14T15:36:54Z"
   }
 }

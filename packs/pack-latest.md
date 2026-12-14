@@ -1,14 +1,14 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-12T03:21:12Z UTC · series: 70 rows since 2026-11-03.
+**Snapshot:** 2026-12-14T15:36:54Z UTC · series: 71 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
-- Capsule index: 10629 capsules (as_of 2026-12-09T23:20:59Z)
+- Capsule index: 10635 capsules (as_of 2026-12-14T02:28:51Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
 - CISA KEV: 1826 entries (released 2026-12-11T20:18:40.5654Z)
@@ -39,7 +39,7 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
 ```json
 {
   "anchors": {
-    "as_of": "2026-12-09T23:21:05Z",
+    "as_of": "2026-12-14T02:28:56Z",
     "ots_state": "PENDING_CALENDAR_COMMITMENT",
     "rekor_state": null,
     "xrpl_state": "PREPARED_NOT_SUBMITTED"
@@ -93,8 +93,8 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
     "untested": 7
   },
   "capsules": {
-    "as_of": "2026-12-09T23:20:59Z",
-    "total": 10629
+    "as_of": "2026-12-14T02:28:51Z",
+    "total": 10635
   },
   "cards": {
     "declared": 335,
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-12T03:21Z",
+    "fetched": "2026-12-14T15:36Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-    "new_30d_downloads": 1407077,
+    "new_30d_downloads": 1640415,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "top_trending": "Qwen/Qwen4-35B-A3B",
-    "trend_score": 2869
+    "trend_score": 2010
   },
   "interop": {
     "mcp_trust": {
@@ -158,9 +158,9 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-12-09T11:51:33Z",
-      "challenge_402": 78,
-      "dead_404_or_unreachable": 17,
+      "as_of": "2026-12-14T14:43:27Z",
+      "challenge_402": 90,
+      "dead_404_or_unreachable": 2,
       "total": 100
     }
   },
@@ -202,7 +202,6 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
     "cadence_last14": 18,
     "cadence_prior14": 27,
     "cadence_weekly": {
-      "2026-W40": 1,
       "2026-W41": 5,
       "2026-W42": 9,
       "2026-W43": 8,
@@ -229,8 +228,8 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
         "cve": "CVE-2026-147577",
         "due": "2026-12-13",
         "epss": 0.04002,
-        "epss_date": "2026-12-11",
-        "epss_percentile": 0.91046,
+        "epss_date": "2026-12-14",
+        "epss_percentile": 0.91068,
         "product": "FortiAnalyzer and FortiManager",
         "vendor": "Fortinet"
       },
@@ -239,8 +238,8 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
         "cve": "CVE-2026-0342",
         "due": "2026-12-24",
         "epss": 0.01611,
-        "epss_date": "2026-12-11",
-        "epss_percentile": 0.77164,
+        "epss_date": "2026-12-14",
+        "epss_percentile": 0.772,
         "product": "PAN-OS",
         "vendor": "Palo Alto Networks"
       },
@@ -249,8 +248,8 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
         "cve": "CVE-2026-145717",
         "due": "2026-12-12",
         "epss": 0.1246,
-        "epss_date": "2026-12-11",
-        "epss_percentile": 0.96446,
+        "epss_date": "2026-12-14",
+        "epss_percentile": 0.96452,
         "product": "BIG-IP APM",
         "vendor": "F5"
       },
@@ -259,8 +258,8 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
         "cve": "CVE-2026-144435",
         "due": "2026-12-23",
         "epss": 0.0249,
-        "epss_date": "2026-12-11",
-        "epss_percentile": 0.85427,
+        "epss_date": "2026-12-14",
+        "epss_percentile": 0.85454,
         "product": "AI Guardrails and Red Team",
         "vendor": "F5"
       },
@@ -269,8 +268,8 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
         "cve": "CVE-2026-131530",
         "due": "2026-12-12",
         "epss": 0.09974,
-        "epss_date": "2026-12-11",
-        "epss_percentile": 0.95845,
+        "epss_date": "2026-12-14",
+        "epss_percentile": 0.95853,
         "product": "Secure Email Gateway",
         "vendor": "Cisco"
       }
@@ -280,18 +279,18 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
       "CVE-2026-142748"
     ],
     "ransomware_sample": {
-      "claimed_today": 0,
+      "claimed_today": 5,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "2027 Dataleaks": 8,
-        "N0n": 24,
+        "Gorgona": 9,
+        "Orova": 9,
+        "Shard": 11,
         "iah6477": 6,
-        "thegentlemen": 23,
-        "ven0m": 10
+        "qilin": 7
       },
-      "window_first": "2026-12-10",
-      "window_last": "2026-12-11"
+      "window_first": "2026-12-11",
+      "window_last": "2026-12-14"
     },
     "ransomware_share_pct": 19.9,
     "shortest_due_windows": [
@@ -337,6 +336,6 @@ fetched LIVE at 2026-12-12T03:21:12Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-12T03:21:12Z"
+  "ts": "2026-12-14T15:36:54Z"
 }
 ```
