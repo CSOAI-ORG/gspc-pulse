@@ -1,10 +1,10 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-14T15:36:54Z UTC · series: 71 rows since 2026-11-03.
+**Snapshot:** 2026-12-15T12:39:40Z UTC · series: 72 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
@@ -139,22 +139,22 @@ fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-14T15:36Z",
+    "fetched": "2026-12-15T12:39Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-    "new_30d_downloads": 1640415,
+    "new_30d_downloads": 1677323,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "top_trending": "Qwen/Qwen4-35B-A3B",
-    "trend_score": 2010
+    "top_trending": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "trend_score": 2267
   },
   "interop": {
     "mcp_trust": {
-      "as_of": "2026-12-07T16:07:56Z",
-      "auth_challenged_401_403": 261,
-      "dead_404_or_unreachable": 21,
-      "initialize_ok_open": 18,
-      "initialize_ok_tools_listed": 189,
+      "as_of": "2026-12-14T21:30:14Z",
+      "auth_challenged_401_403": 265,
+      "dead_404_or_unreachable": 19,
+      "initialize_ok_open": 17,
+      "initialize_ok_tools_listed": 185,
       "partial": true,
-      "registry_rows_seen": 2538,
+      "registry_rows_seen": 2570,
       "unique_hosts": 500
     },
     "x402_trust": {
@@ -199,8 +199,8 @@ fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 18,
-    "cadence_prior14": 27,
+    "cadence_last14": 16,
+    "cadence_prior14": 29,
     "cadence_weekly": {
       "2026-W41": 5,
       "2026-W42": 9,
@@ -219,7 +219,7 @@ fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at t
       "CWE-287": 2,
       "CWE-863": 3,
       "CWE-91": 2,
-      "CWE-918": 3,
+      "CWE-918": 2,
       "CWE-95": 2
     },
     "perimeter_recent": [
@@ -279,18 +279,18 @@ fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at t
       "CVE-2026-142748"
     ],
     "ransomware_sample": {
-      "claimed_today": 5,
+      "claimed_today": 12,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "Gorgona": 9,
-        "Orova": 9,
-        "Shard": 11,
-        "iah6477": 6,
-        "qilin": 7
+        "2027 Dataleaks": 15,
+        "Gorgona": 12,
+        "akira": 6,
+        "qilin": 8,
+        "ven0m": 9
       },
-      "window_first": "2026-12-11",
-      "window_last": "2026-12-14"
+      "window_first": "2026-12-12",
+      "window_last": "2026-12-15"
     },
     "ransomware_share_pct": 19.9,
     "shortest_due_windows": [
@@ -336,6 +336,6 @@ fetched LIVE at 2026-12-14T15:36:54Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-14T15:36:54Z"
+  "ts": "2026-12-15T12:39:40Z"
 }
 ```
