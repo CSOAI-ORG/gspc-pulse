@@ -1,17 +1,17 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-15T12:39:40Z UTC · series: 72 rows since 2026-11-03.
+**Snapshot:** 2026-12-16T06:32:19Z UTC · series: 73 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-16T06:32:19Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
 - Capsule index: 10635 capsules (as_of 2026-12-14T02:28:51Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
-- CISA KEV: 1826 entries (released 2026-12-11T20:18:40.5654Z)
+- CISA KEV: 1828 entries (released 2026-12-15T17:48:53.3599Z)
 
 ## Estate liveness (first-hop status codes)
 - asisecurity-portal.com: `ERR`
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-15T12:39Z",
+    "fetched": "2026-12-16T06:32Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
     "new_30d_downloads": 1677323,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "top_trending": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "trend_score": 2267
+    "trend_score": 2546
   },
   "interop": {
     "mcp_trust": {
@@ -158,16 +158,18 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-12-14T14:43:27Z",
-      "challenge_402": 90,
-      "dead_404_or_unreachable": 2,
+      "as_of": "2026-12-15T14:18:03Z",
+      "challenge_402": 77,
+      "dead_404_or_unreachable": 17,
       "total": 100
     }
   },
   "kev": {
-    "count": 1826,
-    "released": "2026-12-11T20:18:40.5654Z",
+    "count": 1828,
+    "released": "2026-12-15T17:48:53.3599Z",
     "top20": [
+      "CVE-2026-142119",
+      "CVE-2026-123903",
       "CVE-2026-140097",
       "CVE-2026-136858",
       "CVE-2026-147577",
@@ -185,9 +187,7 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
       "CVE-2026-80326",
       "CVE-2026-87887",
       "CVE-2026-125160",
-      "CVE-2026-61500",
-      "CVE-2026-120705",
-      "CVE-2026-129243"
+      "CVE-2026-61500"
     ]
   },
   "meta": {
@@ -199,8 +199,8 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 16,
-    "cadence_prior14": 29,
+    "cadence_last14": 18,
+    "cadence_prior14": 28,
     "cadence_weekly": {
       "2026-W41": 5,
       "2026-W42": 9,
@@ -211,12 +211,13 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
       "2026-W47": 9,
       "2026-W48": 18,
       "2026-W49": 6,
-      "2026-W50": 12
+      "2026-W50": 12,
+      "2026-W51": 2
     },
-    "catalog_total": 1826,
+    "catalog_total": 1828,
     "cwe_top_recent": {
       "CWE-20": 2,
-      "CWE-287": 2,
+      "CWE-287": 3,
       "CWE-863": 3,
       "CWE-91": 2,
       "CWE-918": 2,
@@ -228,8 +229,8 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
         "cve": "CVE-2026-147577",
         "due": "2026-12-13",
         "epss": 0.04002,
-        "epss_date": "2026-12-14",
-        "epss_percentile": 0.91068,
+        "epss_date": "2026-12-15",
+        "epss_percentile": 0.90992,
         "product": "FortiAnalyzer and FortiManager",
         "vendor": "Fortinet"
       },
@@ -238,8 +239,8 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
         "cve": "CVE-2026-0342",
         "due": "2026-12-24",
         "epss": 0.01611,
-        "epss_date": "2026-12-14",
-        "epss_percentile": 0.772,
+        "epss_date": "2026-12-15",
+        "epss_percentile": 0.77133,
         "product": "PAN-OS",
         "vendor": "Palo Alto Networks"
       },
@@ -248,8 +249,8 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
         "cve": "CVE-2026-145717",
         "due": "2026-12-12",
         "epss": 0.1246,
-        "epss_date": "2026-12-14",
-        "epss_percentile": 0.96452,
+        "epss_date": "2026-12-15",
+        "epss_percentile": 0.96391,
         "product": "BIG-IP APM",
         "vendor": "F5"
       },
@@ -257,9 +258,9 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
         "added": "2026-12-09",
         "cve": "CVE-2026-144435",
         "due": "2026-12-23",
-        "epss": 0.0249,
-        "epss_date": "2026-12-14",
-        "epss_percentile": 0.85454,
+        "epss": 0.05105,
+        "epss_date": "2026-12-15",
+        "epss_percentile": 0.92718,
         "product": "AI Guardrails and Red Team",
         "vendor": "F5"
       },
@@ -268,8 +269,8 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
         "cve": "CVE-2026-131530",
         "due": "2026-12-12",
         "epss": 0.09974,
-        "epss_date": "2026-12-14",
-        "epss_percentile": 0.95853,
+        "epss_date": "2026-12-15",
+        "epss_percentile": 0.95795,
         "product": "Secure Email Gateway",
         "vendor": "Cisco"
       }
@@ -279,20 +280,20 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
       "CVE-2026-142748"
     ],
     "ransomware_sample": {
-      "claimed_today": 12,
+      "claimed_today": 1,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
         "2027 Dataleaks": 15,
-        "Gorgona": 12,
-        "akira": 6,
-        "qilin": 8,
-        "ven0m": 9
+        "BrainCipher": 22,
+        "Gorgona": 6,
+        "emperador": 5,
+        "qilin": 5
       },
-      "window_first": "2026-12-12",
-      "window_last": "2026-12-15"
+      "window_first": "2026-12-14",
+      "window_last": "2026-12-16"
     },
-    "ransomware_share_pct": 19.9,
+    "ransomware_share_pct": 20.0,
     "shortest_due_windows": [
       {
         "added": "2025-09-25",
@@ -336,6 +337,6 @@ fetched LIVE at 2026-12-15T12:39:40Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-15T12:39:40Z"
+  "ts": "2026-12-16T06:32:19Z"
 }
 ```

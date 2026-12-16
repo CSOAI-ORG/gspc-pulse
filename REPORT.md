@@ -2,18 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **72** (runners: canonical×3, github-actions×38, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **73** (runners: canonical×3, github-actions×39, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-15T12:39:40Z**
-- Alert cards (frozen deltas): **46**
-- Verification log entries: **64**
+- Latest: **2026-12-16T06:32:19Z**
+- Alert cards (frozen deltas): **47**
+- Verification log entries: **65**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-11-24T21:09:50Z` — kev_count: 1792 → **1795**
-- `2026-11-24T21:09:50Z` — kev_new_ids: **["CVE-2026-132224", "CVE-2026-131914", "CVE-2026-132165"]**
-- `2026-11-24T21:09:50Z` — kev_released: "2026-11-23T19:43:55.7979Z" → **"2026-11-24T17:47:46.199Z"**
 - `2026-11-26T00:18:48Z` — kev_count: 1795 → **1805**
 - `2026-11-26T00:18:48Z` — kev_new_ids: **["CVE-2026-103406", "CVE-2026-133469", "CVE-2025-41450", "CVE-2023-25914", "CVE-**
 - `2026-11-26T00:18:48Z` — kev_released: "2026-11-24T17:47:46.199Z" → **"2026-11-25T19:48:12.4344Z"**
@@ -45,12 +42,15 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-14T15:36:54Z` — capsules_as_of: "2026-12-09T23:20:59Z" → **"2026-12-14T02:28:51Z"**
 - `2026-12-14T15:36:54Z` — capsules_total: 10629 → **10635**
 - `2026-12-15T12:39:40Z` — hf_top_trending: "Qwen/Qwen4-35B-A3B" → **"deepseek-ai/DeepSeek-V4.1-Flash-1214"**
+- `2026-12-16T06:32:19Z` — kev_count: 1826 → **1828**
+- `2026-12-16T06:32:19Z` — kev_new_ids: "CVE-2026-142119" → **"CVE-2026-123903"**
+- `2026-12-16T06:32:19Z` — kev_released: "2026-12-11T20:18:40.5654Z" → **"2026-12-15T17:48:53.3599Z"**
 
 ## Verification cadence (latest 6)
 
-- `2026-12-07T01:52:26Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-10T02:57:27Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-12T03:21:17Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-13T08:33:55Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-14T00:51:44Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-15T12:39:46Z` — verify_root_full public-root.json: **VALID**
+- `2026-12-16T06:32:24Z` — verify_root_full public-root.json: **VALID**
