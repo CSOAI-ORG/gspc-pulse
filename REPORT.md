@@ -2,19 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **74** (runners: canonical×3, github-actions×40, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **75** (runners: canonical×3, github-actions×41, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-17T00:01:26Z**
-- Alert cards (frozen deltas): **48**
+- Latest: **2026-12-17T22:47:26Z**
+- Alert cards (frozen deltas): **49**
 - Verification log entries: **66**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-11-27T21:57:00Z` — capsules_as_of: "2026-11-24T00:42:20Z" → **"2026-11-27T07:11:08Z"**
-- `2026-11-27T21:57:00Z` — kev_count: 1805 → **1808**
-- `2026-11-27T21:57:00Z` — kev_new_ids: **["CVE-2026-120705", "CVE-2026-129243", "CVE-2026-136716"]**
-- `2026-11-27T21:57:00Z` — kev_released: "2026-11-25T19:48:12.4344Z" → **"2026-11-27T18:03:12.5733Z"**
 - `2026-11-30T11:31:47Z` — capsules_as_of: "2026-11-27T07:11:08Z" → **"2026-11-29T02:10:09Z"**
 - `2026-11-30T11:31:47Z` — hf_top_new_30d: "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Co → **"prism-ml/Ternary-Bonsai-2.5-27B-GGUF"**
 - `2026-12-01T01:56:37Z` — kev_count: 1808 → **1810**
@@ -46,6 +42,9 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-17T00:01:26Z` — kev_count: 1828 → **1850**
 - `2026-12-17T00:01:26Z` — kev_new_ids: **["CVE-2022-32793", "CVE-2022-26771", "CVE-2024-3157", "CVE-2026-120017", "CVE-20**
 - `2026-12-17T00:01:26Z` — kev_released: "2026-12-15T17:48:53.3599Z" → **"2026-12-16T20:17:57.528Z"**
+- `2026-12-17T22:47:26Z` — kev_count: 1850 → **1853**
+- `2026-12-17T22:47:26Z` — kev_new_ids: **["CVE-2026-151754", "CVE-2026-154269", "CVE-2026-133146"]**
+- `2026-12-17T22:47:26Z` — kev_released: "2026-12-16T20:17:57.528Z" → **"2026-12-17T20:04:47.4534Z"**
 
 ## Verification cadence (latest 6)
 
