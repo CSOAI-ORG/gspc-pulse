@@ -2,17 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **75** (runners: canonical×3, github-actions×41, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **76** (runners: canonical×3, github-actions×42, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-17T22:47:26Z**
-- Alert cards (frozen deltas): **49**
+- Latest: **2026-12-18T21:08:09Z**
+- Alert cards (frozen deltas): **50**
 - Verification log entries: **67**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-11-30T11:31:47Z` — capsules_as_of: "2026-11-27T07:11:08Z" → **"2026-11-29T02:10:09Z"**
-- `2026-11-30T11:31:47Z` — hf_top_new_30d: "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Co → **"prism-ml/Ternary-Bonsai-2.5-27B-GGUF"**
 - `2026-12-01T01:56:37Z` — kev_count: 1808 → **1810**
 - `2026-12-01T01:56:37Z` — kev_new_ids: "CVE-2026-125160" → **"CVE-2026-61500"**
 - `2026-12-01T01:56:37Z` — kev_released: "2026-11-27T18:03:12.5733Z" → **"2026-11-30T19:44:39.2733Z"**
@@ -45,6 +43,9 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-17T22:47:26Z` — kev_count: 1850 → **1853**
 - `2026-12-17T22:47:26Z` — kev_new_ids: **["CVE-2026-151754", "CVE-2026-154269", "CVE-2026-133146"]**
 - `2026-12-17T22:47:26Z` — kev_released: "2026-12-16T20:17:57.528Z" → **"2026-12-17T20:04:47.4534Z"**
+- `2026-12-18T21:08:09Z` — kev_count: 1853 → **1861**
+- `2026-12-18T21:08:09Z` — kev_new_ids: **["CVE-2026-152070", "CVE-2026-152079", "CVE-2026-146888", "CVE-2026-146879", "CV**
+- `2026-12-18T21:08:09Z` — kev_released: "2026-12-17T20:04:47.4534Z" → **"2026-12-18T19:46:51.5617Z"**
 
 ## Verification cadence (latest 6)
 
