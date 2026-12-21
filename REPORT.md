@@ -2,17 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **77** (runners: canonical×3, github-actions×43, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **78** (runners: canonical×3, github-actions×44, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-21T08:50:08Z**
-- Alert cards (frozen deltas): **51**
+- Latest: **2026-12-21T18:54:35Z**
+- Alert cards (frozen deltas): **52**
 - Verification log entries: **70**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-12-02T16:05:43Z` — capsules_as_of: "2026-11-29T02:10:09Z" → **"2026-11-30T21:12:21Z"**
-- `2026-12-02T16:05:43Z` — hf_top_trending: "thinkingmachines/Inkling-2-Mini" → **"Amazon-FMR/Ergo"**
 - `2026-12-04T19:01:56Z` — hf_top_trending: "Amazon-FMR/Ergo" → **"Qwen/Qwen4-35B-A3B"**
 - `2026-12-04T19:01:56Z` — kev_count: 1810 → **1814**
 - `2026-12-04T19:01:56Z` — kev_new_ids: **["CVE-2026-139934", "CVE-2026-80325", "CVE-2026-80326", "CVE-2026-87887"]**
@@ -25,13 +23,13 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-10T18:02:40Z` — kev_new_ids: **["CVE-2026-136858", "CVE-2026-147577", "CVE-2026-0342"]**
 - `2026-12-10T18:02:40Z` — kev_released: "2026-12-09T20:16:27.4496Z" → **"2026-12-10T17:25:26.4772Z"**
 - `2026-12-12T03:21:12Z` — kev_count: 1824 → **1826**
-- `2026-12-12T03:21:12Z` — kev_new_ids: "CVE-2026-140097" → **"CVE-2026-105519"**
+- `2026-12-12T03:21:12Z` — kev_new_ids: **["CVE-2026-140097", "CVE-2026-105519"]**
 - `2026-12-12T03:21:12Z` — kev_released: "2026-12-10T17:25:26.4772Z" → **"2026-12-11T20:18:40.5654Z"**
 - `2026-12-14T15:36:54Z` — capsules_as_of: "2026-12-09T23:20:59Z" → **"2026-12-14T02:28:51Z"**
 - `2026-12-14T15:36:54Z` — capsules_total: 10629 → **10635**
 - `2026-12-15T12:39:40Z` — hf_top_trending: "Qwen/Qwen4-35B-A3B" → **"deepseek-ai/DeepSeek-V4.1-Flash-1214"**
 - `2026-12-16T06:32:19Z` — kev_count: 1826 → **1828**
-- `2026-12-16T06:32:19Z` — kev_new_ids: "CVE-2026-142119" → **"CVE-2026-123903"**
+- `2026-12-16T06:32:19Z` — kev_new_ids: **["CVE-2026-142119", "CVE-2026-123903"]**
 - `2026-12-16T06:32:19Z` — kev_released: "2026-12-11T20:18:40.5654Z" → **"2026-12-15T17:48:53.3599Z"**
 - `2026-12-17T00:01:26Z` — capsules_as_of: "2026-12-14T02:28:51Z" → **"2026-12-16T03:49:17Z"**
 - `2026-12-17T00:01:26Z` — kev_count: 1828 → **1850**
@@ -44,6 +42,7 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-18T21:08:09Z` — kev_new_ids: **["CVE-2026-152070", "CVE-2026-152079", "CVE-2026-146888", "CVE-2026-146879", "CV**
 - `2026-12-18T21:08:09Z` — kev_released: "2026-12-17T20:04:47.4534Z" → **"2026-12-18T19:46:51.5617Z"**
 - `2026-12-21T08:50:08Z` — hf_top_new_30d: "prism-ml/Ternary-Bonsai-2.5-27B-GGUF" → **"nokeepai/Qwen4-35B-A3B-Unbound-GGUF"**
+- `2026-12-21T18:54:35Z` — hf_top_new_30d: "nokeepai/Qwen4-35B-A3B-Unbound-GGUF" → **"prism-ml/Ternary-Bonsai-2.5-27B-GGUF"**
 
 ## Verification cadence (latest 6)
 
