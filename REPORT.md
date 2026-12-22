@@ -2,19 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **78** (runners: canonical×3, github-actions×44, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **79** (runners: canonical×3, github-actions×45, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-21T18:54:35Z**
-- Alert cards (frozen deltas): **52**
-- Verification log entries: **70**
+- Latest: **2026-12-22T01:22:27Z**
+- Alert cards (frozen deltas): **53**
+- Verification log entries: **71**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-12-04T19:01:56Z` — hf_top_trending: "Amazon-FMR/Ergo" → **"Qwen/Qwen4-35B-A3B"**
-- `2026-12-04T19:01:56Z` — kev_count: 1810 → **1814**
-- `2026-12-04T19:01:56Z` — kev_new_ids: **["CVE-2026-139934", "CVE-2026-80325", "CVE-2026-80326", "CVE-2026-87887"]**
-- `2026-12-04T19:01:56Z` — kev_released: "2026-11-30T19:44:39.2733Z" → **"2026-12-04T18:49:17.5459Z"**
 - `2026-12-10T02:57:22Z` — capsules_as_of: "2026-11-30T21:12:21Z" → **"2026-12-09T23:20:59Z"**
 - `2026-12-10T02:57:22Z` — kev_count: 1814 → **1821**
 - `2026-12-10T02:57:22Z` — kev_new_ids: **["CVE-2026-23871", "CVE-2026-52910", "CVE-2026-142748", "CVE-2026-145717", "CVE-**
@@ -43,12 +39,14 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-18T21:08:09Z` — kev_released: "2026-12-17T20:04:47.4534Z" → **"2026-12-18T19:46:51.5617Z"**
 - `2026-12-21T08:50:08Z` — hf_top_new_30d: "prism-ml/Ternary-Bonsai-2.5-27B-GGUF" → **"nokeepai/Qwen4-35B-A3B-Unbound-GGUF"**
 - `2026-12-21T18:54:35Z` — hf_top_new_30d: "nokeepai/Qwen4-35B-A3B-Unbound-GGUF" → **"prism-ml/Ternary-Bonsai-2.5-27B-GGUF"**
+- `2026-12-22T01:22:27Z` — capsules_as_of: "2026-12-16T03:49:17Z" → **"2026-12-21T18:00:29Z"**
+- `2026-12-22T01:22:27Z` — hf_top_trending: "deepseek-ai/DeepSeek-V4.1-Flash-1214" → **"mistralai/NemoChonk-Nano-95B-A7B-Preview"**
 
 ## Verification cadence (latest 6)
 
-- `2026-12-16T06:32:24Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-17T00:01:32Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-18T02:17:19Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-19T00:29:31Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-20T00:55:04Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-21T02:00:27Z` — verify_root_full public-root.json: **VALID**
+- `2026-12-22T01:22:33Z` — verify_root_full public-root.json: **VALID**

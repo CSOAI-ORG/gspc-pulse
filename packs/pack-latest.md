@@ -1,14 +1,14 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-21T18:54:35Z UTC · series: 78 rows since 2026-11-03.
+**Snapshot:** 2026-12-22T01:22:27Z UTC · series: 79 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-22T01:22:27Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
-- Capsule index: 10635 capsules (as_of 2026-12-16T03:49:17Z)
+- Capsule index: 10635 capsules (as_of 2026-12-21T18:00:29Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
 - CISA KEV: 1861 entries (released 2026-12-18T19:46:51.5617Z)
@@ -39,7 +39,7 @@ fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at t
 ```json
 {
   "anchors": {
-    "as_of": "2026-12-16T19:00:29Z",
+    "as_of": "2026-12-21T18:00:35Z",
     "ots_state": "PENDING_CALENDAR_COMMITMENT",
     "rekor_state": null,
     "xrpl_state": "PREPARED_NOT_SUBMITTED"
@@ -93,7 +93,7 @@ fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at t
     "untested": 7
   },
   "capsules": {
-    "as_of": "2026-12-16T03:49:17Z",
+    "as_of": "2026-12-21T18:00:29Z",
     "total": 10635
   },
   "cards": {
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-21T18:54Z",
+    "fetched": "2026-12-22T01:22Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
     "new_30d_downloads": 1987024,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "top_trending": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "trend_score": 2049
+    "top_trending": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "trend_score": 1955
   },
   "interop": {
     "mcp_trust": {
@@ -199,8 +199,8 @@ fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 49,
-    "cadence_prior14": 22,
+    "cadence_last14": 48,
+    "cadence_prior14": 21,
     "cadence_weekly": {
       "2026-W42": 9,
       "2026-W43": 8,
@@ -329,17 +329,17 @@ fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at t
       "CVE-2026-142748"
     ],
     "ransomware_sample": {
-      "claimed_today": 30,
+      "claimed_today": 0,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
+        "2027 Dataleaks": 30,
         "Barracuda": 4,
         "N0n": 20,
-        "medusalocker": 12,
-        "rhysida": 9,
+        "rhysida": 6,
         "ven0m": 6
       },
-      "window_first": "2026-12-17",
+      "window_first": "2026-12-19",
       "window_last": "2026-12-21"
     },
     "ransomware_share_pct": 19.7,
@@ -386,6 +386,6 @@ fetched LIVE at 2026-12-21T18:54:35Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-21T18:54:35Z"
+  "ts": "2026-12-22T01:22:27Z"
 }
 ```
