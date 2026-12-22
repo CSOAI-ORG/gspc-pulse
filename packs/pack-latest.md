@@ -1,17 +1,17 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-22T16:42:57Z UTC · series: 80 rows since 2026-11-03.
+**Snapshot:** 2026-12-22T21:55:57Z UTC · series: 81 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-22T21:55:57Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
 - Capsule index: 10635 capsules (as_of 2026-12-21T18:00:29Z)
 - Public root: 452 cards (as_of 2026-11-21T23:11:50Z)
 - Signed cards: 335 declared / 335 in store (two labelled numbers)
-- CISA KEV: 1861 entries (released 2026-12-22T15:13:22.7987Z)
+- CISA KEV: 1863 entries (released 2026-12-22T17:44:22.387Z)
 
 ## Estate liveness (first-hop status codes)
 - asisecurity-portal.com: `ERR`
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-22T16:43Z",
+    "fetched": "2026-12-22T21:56Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
     "new_30d_downloads": 2025794,
     "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "top_trending": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "trend_score": 2046
+    "trend_score": 2079
   },
   "interop": {
     "mcp_trust": {
@@ -165,9 +165,11 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
     }
   },
   "kev": {
-    "count": 1861,
-    "released": "2026-12-22T15:13:22.7987Z",
+    "count": 1863,
+    "released": "2026-12-22T17:44:22.387Z",
     "top20": [
+      "CVE-2026-138442",
+      "CVE-2026-145459",
       "CVE-2026-152070",
       "CVE-2026-152079",
       "CVE-2026-146888",
@@ -185,9 +187,7 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
       "CVE-2022-26771",
       "CVE-2024-3157",
       "CVE-2026-120017",
-      "CVE-2025-29927",
-      "CVE-2026-86934",
-      "CVE-2026-58072"
+      "CVE-2025-29927"
     ]
   },
   "meta": {
@@ -199,7 +199,7 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
     "card_count": 452
   },
   "swan": {
-    "cadence_last14": 48,
+    "cadence_last14": 50,
     "cadence_prior14": 21,
     "cadence_weekly": {
       "2026-W42": 9,
@@ -211,16 +211,17 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
       "2026-W48": 18,
       "2026-W49": 4,
       "2026-W50": 12,
-      "2026-W51": 37
+      "2026-W51": 37,
+      "2026-W52": 2
     },
-    "catalog_total": 1861,
+    "catalog_total": 1863,
     "cwe_top_recent": {
       "CWE-287": 4,
       "CWE-78": 5,
       "CWE-787": 3,
       "CWE-79": 4,
       "CWE-863": 3,
-      "CWE-89": 2
+      "CWE-89": 3
     },
     "perimeter_recent": [
       {
@@ -329,20 +330,20 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
       "CVE-2026-142748"
     ],
     "ransomware_sample": {
-      "claimed_today": 10,
+      "claimed_today": 18,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "2027 Dataleaks": 30,
+        "2027 Dataleaks": 29,
+        "Aoqin": 4,
         "Dark Project": 5,
         "N0n": 20,
-        "rhysida": 6,
         "spacebears": 6
       },
       "window_first": "2026-12-20",
       "window_last": "2026-12-22"
     },
-    "ransomware_share_pct": 19.7,
+    "ransomware_share_pct": 19.6,
     "shortest_due_windows": [
       {
         "added": "2025-09-25",
@@ -386,6 +387,6 @@ fetched LIVE at 2026-12-22T16:42:57Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-22T16:42:57Z"
+  "ts": "2026-12-22T21:55:57Z"
 }
 ```

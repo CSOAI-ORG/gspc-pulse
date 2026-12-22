@@ -4,7 +4,7 @@ _Where two independent runners read the same field on the same day and
 _disagreed, plus standing framing/live divergences. Disagreement is the
 _finding: shown, never silently reconciled. Measurement, not endorsement._
 
-- Disputed field-days: **20**
+- Disputed field-days: **21**
 - `2026-11-03` — cards_store = 335 (manual-reproduction); cards_store = 336 (canonical, gspc-live-zcode)
 - `2026-11-04` — cards_store = 335 (manual-reproduction); cards_store = 336 (gspc-live-zcode, gspc-live@0.3.4, gspc-live@0.5.0)
 - `2026-11-07` — cards_store = 335 (manual-reproduction); cards_store = 336 (gspc-live-zcode)
@@ -25,6 +25,7 @@ _finding: shown, never silently reconciled. Measurement, not endorsement._
 - `2026-11-24` — kev_count = 1792 (github-actions); kev_count = 1795 (github-actions)
 - `2026-12-10` — kev_count = 1821 (github-actions); kev_count = 1824 (github-actions)
 - `2026-12-17` — kev_count = 1850 (github-actions); kev_count = 1853 (github-actions)
+- `2026-12-22` — kev_count = 1861 (github-actions); kev_count = 1863 (github-actions)
 
 ## Known standing divergences (two/three labelled numbers)
 
