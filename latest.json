@@ -105,12 +105,12 @@
       }
     },
     "hf": {
-      "fetched": "2026-12-22T01:22Z",
+      "fetched": "2026-12-22T16:43Z",
       "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
-      "new_30d_downloads": 1987024,
+      "new_30d_downloads": 2025794,
       "top_new_30d": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "top_trending": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "trend_score": 1955
+      "trend_score": 2046
     },
     "interop": {
       "mcp_trust": {
@@ -124,15 +124,15 @@
         "unique_hosts": 500
       },
       "x402_trust": {
-        "as_of": "2026-12-21T15:57:24Z",
-        "challenge_402": 89,
-        "dead_404_or_unreachable": 5,
+        "as_of": "2026-12-22T14:28:49Z",
+        "challenge_402": 77,
+        "dead_404_or_unreachable": 17,
         "total": 100
       }
     },
     "kev": {
       "count": 1861,
-      "released": "2026-12-18T19:46:51.5617Z",
+      "released": "2026-12-22T15:13:22.7987Z",
       "top20": [
         "CVE-2026-152070",
         "CVE-2026-152079",
@@ -194,8 +194,8 @@
           "cve": "CVE-2026-151754",
           "due": "2026-12-20",
           "epss": 0.02784,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.8716,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.87174,
           "product": "Email Security Gateway (ESG)",
           "vendor": "Barracuda Networks"
         },
@@ -204,8 +204,8 @@
           "cve": "CVE-2026-41225",
           "due": "2026-12-19",
           "epss": 0.0086,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.60329,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.60345,
           "product": "BIG-IP",
           "vendor": "F5"
         },
@@ -214,7 +214,7 @@
           "cve": "CVE-2022-0342",
           "due": "2026-12-19",
           "epss": 0.99844,
-          "epss_date": "2026-12-21",
+          "epss_date": "2026-12-22",
           "epss_percentile": 0.99961,
           "product": "Multiple Firewalls",
           "vendor": "Zyxel"
@@ -224,8 +224,8 @@
           "cve": "CVE-2026-142383",
           "due": "2026-12-19",
           "epss": 0.75921,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.99542,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.99543,
           "product": "FortiWeb",
           "vendor": "Fortinet"
         },
@@ -234,8 +234,8 @@
           "cve": "CVE-2026-131524",
           "due": "2026-12-19",
           "epss": 0.09849,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.9579,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.95796,
           "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
           "vendor": "Cisco"
         },
@@ -244,8 +244,8 @@
           "cve": "CVE-2026-147577",
           "due": "2026-12-13",
           "epss": 0.10608,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.96018,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.96023,
           "product": "FortiAnalyzer and FortiManager",
           "vendor": "Fortinet"
         },
@@ -254,8 +254,8 @@
           "cve": "CVE-2026-0342",
           "due": "2026-12-24",
           "epss": 0.04342,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.91691,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.91702,
           "product": "PAN-OS",
           "vendor": "Palo Alto Networks"
         },
@@ -264,8 +264,8 @@
           "cve": "CVE-2026-145717",
           "due": "2026-12-12",
           "epss": 0.13865,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.96714,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.96717,
           "product": "BIG-IP APM",
           "vendor": "F5"
         },
@@ -274,8 +274,8 @@
           "cve": "CVE-2026-144435",
           "due": "2026-12-23",
           "epss": 0.05105,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.92782,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.92791,
           "product": "AI Guardrails and Red Team",
           "vendor": "F5"
         },
@@ -284,8 +284,8 @@
           "cve": "CVE-2026-131530",
           "due": "2026-12-12",
           "epss": 0.10178,
-          "epss_date": "2026-12-21",
-          "epss_percentile": 0.95893,
+          "epss_date": "2026-12-22",
+          "epss_percentile": 0.959,
           "product": "Secure Email Gateway",
           "vendor": "Cisco"
         }
@@ -295,18 +295,18 @@
         "CVE-2026-142748"
       ],
       "ransomware_sample": {
-        "claimed_today": 0,
+        "claimed_today": 10,
         "sample_size": 100,
         "source_kind": "recent-100 leak-site sample, not a census",
         "top_groups_sample": {
           "2027 Dataleaks": 30,
-          "Barracuda": 4,
+          "Dark Project": 5,
           "N0n": 20,
           "rhysida": 6,
-          "ven0m": 6
+          "spacebears": 6
         },
-        "window_first": "2026-12-19",
-        "window_last": "2026-12-21"
+        "window_first": "2026-12-20",
+        "window_last": "2026-12-22"
       },
       "ransomware_share_pct": 19.7,
       "shortest_due_windows": [
@@ -352,6 +352,6 @@
         }
       ]
     },
-    "ts": "2026-12-22T01:22:27Z"
+    "ts": "2026-12-22T16:42:57Z"
   }
 }
