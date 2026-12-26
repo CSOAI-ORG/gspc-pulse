@@ -6,7 +6,7 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - Fluid layers carried: interop-census, swan-scan
 - Latest: **2026-12-25T05:55:40Z**
 - Alert cards (frozen deltas): **57**
-- Verification log entries: **74**
+- Verification log entries: **75**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
@@ -42,9 +42,9 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 
 ## Verification cadence (latest 6)
 
-- `2026-12-20T00:55:04Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-21T02:00:27Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-22T01:22:33Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-23T02:16:44Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-24T03:13:41Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-25T05:55:45Z` — verify_root_full public-root.json: **VALID**
+- `2026-12-26T05:48:24Z` — verify_root_full public-root.json: **VALID**
