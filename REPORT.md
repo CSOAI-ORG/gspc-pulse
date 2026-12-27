@@ -2,16 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **83** (runners: canonical×3, github-actions×49, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **84** (runners: canonical×3, github-actions×50, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-25T05:55:40Z**
-- Alert cards (frozen deltas): **57**
+- Latest: **2026-12-27T20:39:39Z**
+- Alert cards (frozen deltas): **58**
 - Verification log entries: **76**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-12-15T12:39:40Z` — hf_top_trending: "Qwen/Qwen4-35B-A3B" → **"deepseek-ai/DeepSeek-V4.1-Flash-1214"**
 - `2026-12-16T06:32:19Z` — kev_count: 1826 → **1828**
 - `2026-12-16T06:32:19Z` — kev_new_ids: **["CVE-2026-142119", "CVE-2026-123903"]**
 - `2026-12-16T06:32:19Z` — kev_released: "2026-12-11T20:18:40.5654Z" → **"2026-12-15T17:48:53.3599Z"**
@@ -39,6 +38,7 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-25T05:55:40Z` — capsules_as_of: "2026-12-21T18:00:29Z" → **"2026-12-23T15:53:28Z"**
 - `2026-12-25T05:55:40Z` — hf_top_new_30d: "prism-ml/Ternary-Bonsai-2.5-27B-GGUF" → **"joshuaswarren/SelfForge-35B"**
 - `2026-12-25T05:55:40Z` — hf_top_trending: "mistralai/NemoChonk-Nano-95B-A7B-Preview" → **"meta-models/Muse-Glimmer-1.5-30B"**
+- `2026-12-27T20:39:39Z` — hf_top_trending: "meta-models/Muse-Glimmer-1.5-30B" → **"zai-org/GLM-5.4"**
 
 ## Verification cadence (latest 6)
 
