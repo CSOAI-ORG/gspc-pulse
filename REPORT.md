@@ -2,19 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **85** (runners: canonical×3, github-actions×51, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **86** (runners: canonical×3, github-actions×52, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-28T18:58:44Z**
-- Alert cards (frozen deltas): **59**
-- Verification log entries: **77**
+- Latest: **2026-12-29T02:23:25Z**
+- Alert cards (frozen deltas): **60**
+- Verification log entries: **78**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-12-17T00:01:26Z` — capsules_as_of: "2026-12-14T02:28:51Z" → **"2026-12-16T03:49:17Z"**
-- `2026-12-17T00:01:26Z` — kev_count: 1828 → **1850**
-- `2026-12-17T00:01:26Z` — kev_new_ids: **["CVE-2022-32793", "CVE-2022-26771", "CVE-2024-3157", "CVE-2026-120017", "CVE-20**
-- `2026-12-17T00:01:26Z` — kev_released: "2026-12-15T17:48:53.3599Z" → **"2026-12-16T20:17:57.528Z"**
 - `2026-12-17T22:47:26Z` — kev_count: 1850 → **1853**
 - `2026-12-17T22:47:26Z` — kev_new_ids: **["CVE-2026-151754", "CVE-2026-154269", "CVE-2026-133146"]**
 - `2026-12-17T22:47:26Z` — kev_released: "2026-12-16T20:17:57.528Z" → **"2026-12-17T20:04:47.4534Z"**
@@ -37,12 +33,15 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-25T05:55:40Z` — hf_top_trending: "mistralai/NemoChonk-Nano-95B-A7B-Preview" → **"meta-models/Muse-Glimmer-1.5-30B"**
 - `2026-12-27T20:39:39Z` — hf_top_trending: "meta-models/Muse-Glimmer-1.5-30B" → **"zai-org/GLM-5.4"**
 - `2026-12-28T18:58:44Z` — hf_top_new_30d: "joshuaswarren/SelfForge-35B" → **"ego-ai/Gemma-4-31B-Persona-Voice-GGUF"**
+- `2026-12-29T02:23:25Z` — kev_count: 1867 → **1870**
+- `2026-12-29T02:23:25Z` — kev_new_ids: **["CVE-2026-152654", "CVE-2026-139968", "CVE-2026-155261"]**
+- `2026-12-29T02:23:25Z` — kev_released: "2026-12-23T17:48:01.4745Z" → **"2026-12-28T18:50:03.3861Z"**
 
 ## Verification cadence (latest 6)
 
-- `2026-12-23T02:16:44Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-24T03:13:41Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-25T05:55:45Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-26T05:48:24Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-27T01:28:48Z` — verify_root_full public-root.json: **VALID**
 - `2026-12-28T01:02:28Z` — verify_root_full public-root.json: **VALID**
+- `2026-12-29T02:23:32Z` — verify_root_full public-root.json: **VALID**

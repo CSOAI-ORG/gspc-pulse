@@ -105,12 +105,12 @@
       }
     },
     "hf": {
-      "fetched": "2026-12-28T18:58Z",
+      "fetched": "2026-12-29T02:23Z",
       "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
       "new_30d_downloads": 10764493,
       "top_new_30d": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
       "top_trending": "zai-org/GLM-5.4",
-      "trend_score": 940
+      "trend_score": 965
     },
     "interop": {
       "mcp_trust": {
@@ -124,16 +124,19 @@
         "unique_hosts": 500
       },
       "x402_trust": {
-        "as_of": "2026-12-28T07:13:32Z",
-        "challenge_402": 98,
-        "dead_404_or_unreachable": 0,
+        "as_of": "2026-12-28T22:52:09Z",
+        "challenge_402": 89,
+        "dead_404_or_unreachable": 4,
         "total": 100
       }
     },
     "kev": {
-      "count": 1867,
-      "released": "2026-12-23T17:48:01.4745Z",
+      "count": 1870,
+      "released": "2026-12-28T18:50:03.3861Z",
       "top20": [
+        "CVE-2026-152654",
+        "CVE-2026-139968",
+        "CVE-2026-155261",
         "CVE-2026-156442",
         "CVE-2026-156441",
         "CVE-2026-125615",
@@ -150,10 +153,7 @@
         "CVE-2026-155117",
         "CVE-2026-155111",
         "CVE-2026-155112",
-        "CVE-2026-151754",
-        "CVE-2026-154269",
-        "CVE-2026-133146",
-        "CVE-2022-32793"
+        "CVE-2026-151754"
       ]
     },
     "meta": {
@@ -165,8 +165,8 @@
       "card_count": 452
     },
     "swan": {
-      "cadence_last14": 43,
-      "cadence_prior14": 16,
+      "cadence_last14": 46,
+      "cadence_prior14": 14,
       "cadence_weekly": {
         "2026-W43": 8,
         "2026-W44": 10,
@@ -177,18 +177,29 @@
         "2026-W49": 4,
         "2026-W50": 12,
         "2026-W51": 37,
-        "2026-W52": 6
+        "2026-W52": 6,
+        "2026-W53": 3
       },
-      "catalog_total": 1867,
+      "catalog_total": 1870,
       "cwe_top_recent": {
         "CWE-287": 4,
-        "CWE-306": 3,
+        "CWE-306": 4,
         "CWE-78": 6,
         "CWE-787": 3,
-        "CWE-79": 4,
+        "CWE-79": 3,
         "CWE-89": 4
       },
       "perimeter_recent": [
+        {
+          "added": "2026-12-28",
+          "cve": "CVE-2026-152654",
+          "due": "2026-12-31",
+          "epss": 0.01991,
+          "epss_date": "2026-12-28",
+          "epss_percentile": 0.81857,
+          "product": "SMA1000 Appliances",
+          "vendor": "SonicWall"
+        },
         {
           "added": "2026-12-17",
           "cve": "CVE-2026-151754",
@@ -295,14 +306,14 @@
         "CVE-2026-142748"
       ],
       "ransomware_sample": {
-        "claimed_today": 8,
+        "claimed_today": 0,
         "sample_size": 100,
         "source_kind": "recent-100 leak-site sample, not a census",
         "top_groups_sample": {
-          "Wasp": 14,
+          "Wasp": 10,
           "gunra": 8,
+          "lockbit5": 7,
           "payload": 8,
-          "qilin": 8,
           "thegentlemen": 11
         },
         "window_first": "2026-12-25",
@@ -352,6 +363,6 @@
         }
       ]
     },
-    "ts": "2026-12-28T18:58:44Z"
+    "ts": "2026-12-29T02:23:25Z"
   }
 }
