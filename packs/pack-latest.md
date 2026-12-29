@@ -1,10 +1,10 @@
 # Evidence Pack — GSPC Live Pulse (rolling latest)
 
 **Cite as:** GSPC live pulse — CSOAI / Council of AI (councilof.ai), CC BY 4.0.
-**Snapshot:** 2026-12-29T02:23:25Z UTC · series: 86 rows since 2026-11-03.
+**Snapshot:** 2026-12-29T10:53:51Z UTC · series: 87 rows since 2026-11-03.
 
 Measurement, not endorsement; never a certification. Every value below was
-fetched LIVE at 2026-12-29T02:23:25Z and is traceable to its source surface at that moment.
+fetched LIVE at 2026-12-29T10:53:51Z and is traceable to its source surface at that moment.
 
 ## Frozen layer
 - GSPC board: 34 measured of 34 slots · separated leads 0 · ties 7 · untested 7
@@ -139,12 +139,12 @@ fetched LIVE at 2026-12-29T02:23:25Z and is traceable to its source surface at t
     }
   },
   "hf": {
-    "fetched": "2026-12-29T02:23Z",
+    "fetched": "2026-12-29T10:53Z",
     "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
     "new_30d_downloads": 10764493,
     "top_new_30d": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-    "top_trending": "zai-org/GLM-5.4",
-    "trend_score": 965
+    "top_trending": "TelegramMessenger/TinyASR",
+    "trend_score": 1078
   },
   "interop": {
     "mcp_trust": {
@@ -158,9 +158,9 @@ fetched LIVE at 2026-12-29T02:23:25Z and is traceable to its source surface at t
       "unique_hosts": 500
     },
     "x402_trust": {
-      "as_of": "2026-12-28T22:52:09Z",
-      "challenge_402": 89,
-      "dead_404_or_unreachable": 4,
+      "as_of": "2026-12-29T07:33:37Z",
+      "challenge_402": 75,
+      "dead_404_or_unreachable": 15,
       "total": 100
     }
   },
@@ -340,18 +340,18 @@ fetched LIVE at 2026-12-29T02:23:25Z and is traceable to its source surface at t
       "CVE-2026-142748"
     ],
     "ransomware_sample": {
-      "claimed_today": 0,
+      "claimed_today": 12,
       "sample_size": 100,
       "source_kind": "recent-100 leak-site sample, not a census",
       "top_groups_sample": {
-        "Wasp": 10,
+        "N0n": 8,
+        "Wasp": 14,
         "gunra": 8,
         "lockbit5": 7,
-        "payload": 8,
-        "thegentlemen": 11
+        "payload": 8
       },
       "window_first": "2026-12-25",
-      "window_last": "2026-12-28"
+      "window_last": "2026-12-29"
     },
     "ransomware_share_pct": 19.6,
     "shortest_due_windows": [
@@ -397,6 +397,6 @@ fetched LIVE at 2026-12-29T02:23:25Z and is traceable to its source surface at t
       }
     ]
   },
-  "ts": "2026-12-29T02:23:25Z"
+  "ts": "2026-12-29T10:53:51Z"
 }
 ```

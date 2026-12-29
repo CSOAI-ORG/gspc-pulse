@@ -105,12 +105,12 @@
       }
     },
     "hf": {
-      "fetched": "2026-12-29T02:23Z",
+      "fetched": "2026-12-29T10:53Z",
       "method": "trending + new-with-traction (30d cohort) \u2014 no downloads leaderboard ever",
       "new_30d_downloads": 10764493,
       "top_new_30d": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-      "top_trending": "zai-org/GLM-5.4",
-      "trend_score": 965
+      "top_trending": "TelegramMessenger/TinyASR",
+      "trend_score": 1078
     },
     "interop": {
       "mcp_trust": {
@@ -124,9 +124,9 @@
         "unique_hosts": 500
       },
       "x402_trust": {
-        "as_of": "2026-12-28T22:52:09Z",
-        "challenge_402": 89,
-        "dead_404_or_unreachable": 4,
+        "as_of": "2026-12-29T07:33:37Z",
+        "challenge_402": 75,
+        "dead_404_or_unreachable": 15,
         "total": 100
       }
     },
@@ -306,18 +306,18 @@
         "CVE-2026-142748"
       ],
       "ransomware_sample": {
-        "claimed_today": 0,
+        "claimed_today": 12,
         "sample_size": 100,
         "source_kind": "recent-100 leak-site sample, not a census",
         "top_groups_sample": {
-          "Wasp": 10,
+          "N0n": 8,
+          "Wasp": 14,
           "gunra": 8,
           "lockbit5": 7,
-          "payload": 8,
-          "thegentlemen": 11
+          "payload": 8
         },
         "window_first": "2026-12-25",
-        "window_last": "2026-12-28"
+        "window_last": "2026-12-29"
       },
       "ransomware_share_pct": 19.6,
       "shortest_due_windows": [
@@ -363,6 +363,6 @@
         }
       ]
     },
-    "ts": "2026-12-29T02:23:25Z"
+    "ts": "2026-12-29T10:53:51Z"
   }
 }
