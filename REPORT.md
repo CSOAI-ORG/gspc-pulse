@@ -2,16 +2,15 @@
 
 _Regenerated every pulse. Measurement, not endorsement; never a certification. License CC BY 4.0._
 
-- Rows: **88** (runners: canonical×3, github-actions×54, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
+- Rows: **89** (runners: canonical×3, github-actions×55, gspc-live-zcode×15, gspc-live@0.3.4×1, gspc-live@0.5.0×1, m4-node×3, manual-reproduction×11)
 - Fluid layers carried: interop-census, swan-scan
-- Latest: **2026-12-29T18:48:00Z**
-- Alert cards (frozen deltas): **62**
+- Latest: **2026-12-30T16:03:14Z**
+- Alert cards (frozen deltas): **63**
 - Verification log entries: **79**
 - Domains OK (2xx first-hop): **14 / 20**
 
 ## Frozen-delta timeline (latest 12)
 
-- `2026-12-21T08:50:08Z` — hf_top_new_30d: "prism-ml/Ternary-Bonsai-2.5-27B-GGUF" → **"nokeepai/Qwen4-35B-A3B-Unbound-GGUF"**
 - `2026-12-21T18:54:35Z` — hf_top_new_30d: "nokeepai/Qwen4-35B-A3B-Unbound-GGUF" → **"prism-ml/Ternary-Bonsai-2.5-27B-GGUF"**
 - `2026-12-22T01:22:27Z` — capsules_as_of: "2026-12-16T03:49:17Z" → **"2026-12-21T18:00:29Z"**
 - `2026-12-22T01:22:27Z` — hf_top_trending: "deepseek-ai/DeepSeek-V4.1-Flash-1214" → **"mistralai/NemoChonk-Nano-95B-A7B-Preview"**
@@ -34,6 +33,10 @@ _Regenerated every pulse. Measurement, not endorsement; never a certification. L
 - `2026-12-29T18:48:00Z` — kev_count: 1870 → **1874**
 - `2026-12-29T18:48:00Z` — kev_new_ids: **["CVE-2026-161211", "CVE-2026-52728", "CVE-2020-15175", "CVE-2026-149358"]**
 - `2026-12-29T18:48:00Z` — kev_released: "2026-12-28T18:50:03.3861Z" → **"2026-12-29T17:48:43.0698Z"**
+- `2026-12-30T16:03:14Z` — capsules_as_of: "2026-12-23T15:53:28Z" → **"2026-12-29T16:36:39Z"**
+- `2026-12-30T16:03:14Z` — kev_count: 1874 → **1882**
+- `2026-12-30T16:03:14Z` — kev_new_ids: **["CVE-2026-107105", "CVE-2026-149566", "CVE-2026-13403", "CVE-2026-107101", "CVE**
+- `2026-12-30T16:03:14Z` — kev_released: "2026-12-29T17:48:43.0698Z" → **"2026-12-30T15:51:05.4745Z"**
 
 ## Verification cadence (latest 6)
 
